@@ -1,0 +1,137 @@
+
+/* NEXORA FINAL NAVBAR */
+
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 76px;
+    padding: 0 3%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    z-index: 100;
+
+    background: linear-gradient(
+        105deg,
+        #45108c,
+        #29105e,
+        #17132f
+    );
+    border-bottom: 1px solid rgba(255,255,255,.12);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.nav-links a:hover {
+    color: #c4a4ff;
+}
+
+.nav-links .offers-link {
+    color: #ffaaaa;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.search-container {
+    width: 340px !important;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    padding: 0 14px;
+    border: 1px solid rgba(255,255,255,.4);
+    border-radius: 30px;
+    background: rgba(255,255,255,.09);
+}
+
+.search-container:focus-within {
+    border-color: #c4a4ff;
+}
+
+.search-container input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-size: 12px;
+}
+
+.search-container input::placeholder {
+    color: #c5bbd5;
+}
+
+.search-container button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.search-container svg,
+.nav-icon svg,
+.signin-link svg {
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: white;
+    stroke-width: 1.5;
+}
+
+.nav-icon,
+.signin-link {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: white;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+@media(max-width: 1000px) {
+    .search-container {
+        width: 220px !important;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+}
+
+@media(max-width: 700px) {
+    .navbar {
+        height: auto;
+        min-height: 110px;
+        flex-wrap: wrap;
+        padding: 12px 4%;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .search-container {
+        width: 180px !important;
+    }
+}
